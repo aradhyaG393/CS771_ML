@@ -1,1 +1,1 @@
-# CS771_ML
+# CS771-Project
